@@ -1,4 +1,4 @@
-![Creeponia](https://github.com/user-attachments/assets/d66edae5-7bc6-4072-9bec-74af634f3c2f)
+![Creeponia](https://github.com/user-attachments/assets/74f3fdb5-983f-4858-8c53-ac0f9827f201)
 
 ## New features:
 * **Custom trees** - The trees in Creeponia are custom-built with natural curves, realistic leaves and such. Inspired by the Amazon rainforest and the forests near Sofia, Bulgaria
