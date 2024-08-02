@@ -22,3 +22,6 @@
 * Much more variety in blocks for texturing, as well as dead corals for "vegetation"
 * Harder to find bosses, incentivising exploration. This biome is very fun to fly around on an elytra
 * Refactored structures, like the Lottoman house being turned into a bar, the Baron "Castle" being turned into a mechanism/horn that spews out Tharaflies
+
+## Planned content:
+* Baroness arena gauntlet - instead of a platform, the Baroness arena has a gauntlet similar to Twitlight forest, with industrial/monarchistic elements - a giant tower with the Baroness at the top
