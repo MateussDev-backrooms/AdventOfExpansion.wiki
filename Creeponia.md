@@ -22,3 +22,8 @@
 * Adjusted grass generation for better visual balance
 * Adjusted sky and fog color for less eye pain
 * Visual overhauls of existing structures (Except Creep HQ, I have plans for it)
+
+## Planned content:
+* Creep HQ gauntlet - Instead of just being a tall structure, Creep HQ will be similar to Twitlight forest's boss dungeons/gauntlets. The building will be themed around an office building, where you move through hallways and offices with creepers working there for the CEO - C.R.E.E.P
+* Creeper hotel - A large hotel housing various creepers
+* Underground structures - Long stalagtites and other structures for the underground of Creeponia
